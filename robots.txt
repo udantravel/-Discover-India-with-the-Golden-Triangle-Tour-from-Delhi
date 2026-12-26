@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://udantravel.github.io/-Discover-India-with-the-Golden-Triangle-Tour-from-Delhi/sitemap.xml

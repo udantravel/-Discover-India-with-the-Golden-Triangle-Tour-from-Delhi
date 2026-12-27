@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://udan-road-trip-planner.statichost.page/sitemap.xml
